@@ -1,0 +1,1 @@
+# Alert-Rule-for-Suspicious-Web-Request-Powershell-
